@@ -2,7 +2,6 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 from rdkit import Chem
-from rdkit.Chem import Draw, AllChem
 from rdkit.Chem import rdMolDescriptors
 from io import BytesIO
 import base64
